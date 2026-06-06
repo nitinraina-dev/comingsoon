@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CachedInfo - Coming Soon</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#0f172a,#1e293b,#020617);
+            overflow:hidden;
+            color:white;
+        }
+
+        .bg-circle{
+            position:absolute;
+            border-radius:50%;
+            filter:blur(80px);
+            opacity:0.4;
+            animation:float 8s ease-in-out infinite;
+        }
+
+        .circle1{
+            width:300px;
+            height:300px;
+            background:#3b82f6;
+            top:-100px;
+            left:-100px;
+        }
+
+        .circle2{
+            width:250px;
+            height:250px;
+            background:#8b5cf6;
+            bottom:-80px;
+            right:-80px;
+            animation-delay:2s;
+        }
+
+        @keyframes float{
+            0%,100%{transform:translateY(0px);}
+            50%{transform:translateY(25px);}
+        }
+
+        .container{
+            text-align:center;
+            max-width:700px;
+            padding:40px;
+            position:relative;
+            z-index:10;
+        }
+
+        .logo{
+            font-size:4rem;
+            font-weight:700;
+            background:linear-gradient(90deg,#60a5fa,#a78bfa);
+            -webkit-background-clip:text;
+            -webkit-text-fill-color:transparent;
+            margin-bottom:10px;
+        }
+
+        .tagline{
+            color:#94a3b8;
+            font-size:1.1rem;
+            margin-bottom:40px;
+        }
+
+        h1{
+            font-size:3rem;
+            margin-bottom:20px;
+        }
+
+        p{
+            color:#cbd5e1;
+            line-height:1.8;
+            margin-bottom:35px;
+        }
+
+        .badge{
+            display:inline-block;
+            padding:12px 24px;
+            border:1px solid rgba(255,255,255,0.15);
+            border-radius:999px;
+            background:rgba(255,255,255,0.05);
+            backdrop-filter:blur(10px);
+            font-weight:500;
+            margin-bottom:30px;
+        }
+
+        .email-box{
+            display:flex;
+            justify-content:center;
+            gap:10px;
+            flex-wrap:wrap;
+        }
+
+        .email-box input{
+            padding:14px 18px;
+            width:320px;
+            border:none;
+            border-radius:12px;
+            outline:none;
+            background:rgba(255,255,255,0.08);
+            color:white;
+        }
+
+        .email-box button{
+            padding:14px 24px;
+            border:none;
+            border-radius:12px;
+            cursor:pointer;
+            background:linear-gradient(90deg,#3b82f6,#8b5cf6);
+            color:white;
+            font-weight:600;
+            transition:0.3s;
+        }
+
+        .email-box button:hover{
+            transform:translateY(-2px);
+        }
+
+        footer{
+            margin-top:40px;
+            color:#64748b;
+            font-size:0.9rem;
+        }
+
+        @media(max-width:768px){
+            .logo{
+                font-size:3rem;
+            }
+
+            h1{
+                font-size:2rem;
+            }
+
+            .email-box input{
+                width:100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-circle circle1"></div>
+    <div class="bg-circle circle2"></div>
+
+    <div class="container">
+
+        <div class="logo">CachedInfo</div>
+        <div class="tagline">Knowledge. Organized. Instantly.</div>
+
+        <div class="badge">🚀 Launching Soon</div>
+
+        <h1>Something Amazing Is Coming</h1>
+
+        <p>
+            We're building a smarter way to discover, organize, and access information.
+            CachedInfo is currently under development and will be launching soon.
+            Stay tuned for updates and be among the first to experience it.
+        </p>
+
+        <div class="email-box">
+            <input type="email" placeholder="Enter your email">
+            <button>Notify Me</button>
+        </div>
+
+        <footer>
+            © 2026 CachedInfo. All rights reserved.
+        </footer>
+
+    </div>
+
+</body>
+</html>
